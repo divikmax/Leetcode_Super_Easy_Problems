@@ -1,0 +1,8 @@
+class Solution:
+    def firstPalindrome(self, words: List[str]) -> str:
+        reverse=""
+        for i in words:
+            if i==i[::-1]:
+                reverse=i
+                break
+        return(reverse)
