@@ -1,0 +1,10 @@
+class Solution:
+    def countDigits(self, num: int) -> int:
+        div=[]
+        temp=num
+        while(temp>0):
+            rem=temp%10
+            if num%rem==0:
+                div.append(rem)
+            temp=temp//10
+        return(len(div))
