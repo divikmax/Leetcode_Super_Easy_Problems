@@ -1,0 +1,13 @@
+class Solution:
+    def differenceOfSum(self, nums: List[int]) -> int:
+        lst=[]
+        sums_of_nums=sum(nums)
+        for i in nums:
+            if i in [1,2,3,4,5,6,7,8,9,0]:
+                lst.append(i)
+            else:
+                while(i>0):
+                    rem=i%10
+                    lst.append(rem)
+                    i=i//10
+        return sums_of_nums-(sum(lst))
