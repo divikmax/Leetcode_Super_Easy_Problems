@@ -1,0 +1,19 @@
+class Solution:
+    def judgeCircle(self, moves: str) -> bool:
+        U=[]
+        D=[]
+        L=[]
+        R=[]
+        for i in range(len(moves)):
+            if moves[i]=='U':
+                U.append(moves[i])
+            elif moves[i]=='D':
+                D.append(moves[i])
+            elif moves[i]=='R':
+                R.append(moves[i])
+            elif moves[i]=='L':
+                L.append(moves[i])
+        if len(L)==len(R) and len(U)==len(D):
+            return True
+        else:
+            return False
