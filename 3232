@@ -1,0 +1,28 @@
+class Solution:
+    def canAliceWin(self, nums: List[int]) -> bool:
+
+        alice = []
+        bob = []
+
+        for i in nums:
+            if i < 10:
+                alice.append(i)
+            else:
+                bob.append(i)
+
+        if sum(alice) > sum(bob):
+            return True
+
+        alice = []
+        bob = []
+
+        for i in nums:
+            if i < 10:
+                bob.append(i)
+            else:
+                alice.append(i)
+
+        if sum(alice) > sum(bob):
+            return True
+        else:
+            return False
